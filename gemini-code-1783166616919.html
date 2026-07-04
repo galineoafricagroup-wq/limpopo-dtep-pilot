@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limpopo DTEP - Executive Pilot Portal</title>
+    <style>
+        :root {
+            --primary-blue: #002060;
+            --dark-panel: #0B132B;
+            --accent-cyan: #00EBFF;
+            --text-light: #F8FAFC;
+            --text-muted: #94A3B8;
+            --border-color: #1E293B;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--dark-panel);
+        }
+
+        /* Responsive Split Screen Layout optimized for 1080p and 4K displays */
+        .boardroom-viewport {
+            display: flex;
+            width: 100%;
+            height: 100vh;
+        }
+
+        /* Left Strategic Control Panel */
+        .control-panel {
+            width: 40%;
+            min-width: 450px;
+            max-width: 600px;
+            background: var(--dark-panel);
+            border-right: 2px solid var(--border-color);
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            padding: 40px;
+            overflow-y: auto;
+            color: var(--text-light);
+        }
+
+        /* Right Interactive Artifact Canvas Container */
+        .canvas-panel {
+            flex: 1;
+            height: 100vh;
+            background: #020617;
+            position: relative;
+        }
+
+        .canvas-iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+
+        /* Typography & Presentation Elements */
+        .header-badge {
+            display: inline-block;
+            background: rgba(0, 235, 255, 0.1);
+            color: var(--accent-cyan);
+            border: 1px solid var(--accent-cyan);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #FFF 60%, var(--accent-cyan));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            line-height: 1.5;
+        }
+
+        .section-card {
+            background: #1C2541;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 25px;
+        }
+
+        .section-card h3 {
+            margin-top: 0;
+            color: var(--text-light);
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .partner-btn {
+            width: 100%;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--border-color);
+            color: var(--text-light);
+            padding: 14px 20px;
+            border-radius: 8px;
+            text-align: left;
+            font-size: 13px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .partner-btn:hover {
+            background: var(--primary-blue);
+            border-color: var(--accent-cyan);
+            transform: translateX(4px);
+        }
+
+        .footer-notice {
+            margin-top: auto;
+            font-size: 11px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            padding-top: 20px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="boardroom-viewport">
+        
+        <!-- LEFT PANEL: EXECUTIVE BRIEFING -->
+        <main class="control-panel">
+            <div class="header-badge">Pilot Staging Environment</div>
+            <h1>Limpopo DTEP</h1>
+            <p class="subtitle">Digital Township Economy Platform. An interactive framework integrating spatial intelligence, local commerce rails, and institutional co-investment frameworks.</p>
+
+            <!-- Interactive Navigation Nodes -->
+            <div class="section-card">
+                <h3>🎮 Functional Pilot Sandbox</h3>
+                <p style="font-size:13px; color: var(--text-muted); line-height:1.6; margin-bottom:20px;">
+                    Use this operational interface layer to evaluate localized trader mapping datasets and POPIA identity verification nodes.
+                </p>
+                <button class="partner-btn" onclick="alert('Navigating to Live Directory Simulation...')">Launch Active Vendor Map Sandbox <span>➔</span></button>
+            </div>
+
+            <!-- Stakeholder Integration Control -->
+            <div class="section-card">
+                <h3>📊 Enterprise Alignment Matrix</h3>
+                <p style="font-size:13px; color: var(--text-muted); margin-bottom:15px;">Select an institutional portfolio to overlay compliance frameworks and budget modules:</p>
+                <button class="partner-btn">Microsoft EEIP Infrastructure Slate <span>➔</span></button>
+                <button class="partner-btn">MTN MoMo Integration & Zero-Rating <span>➔</span></button>
+                <button class="partner-btn">W&RSETA Capacity Building Model <span>➔</span></button>
+                <button class="partner-btn">UK-SA Tech Hub GESI Framework <span>➔</span></button>
+            </div>
+
+            <!-- Global Proprietary Notice Footer -->
+            <footer class="footer-notice">
+                <strong>PROPRIETARY DATA NOTICE:</strong> This presentation workspace contains architectural concepts and integration patterns protected under strict Mutual Non-Disclosure Agreements (MNDA). Unauthorised duplication or distribution is prohibited.
+            </footer>
+        </main>
+
+        <!-- RIGHT PANEL: INTERACTIVE MEDIA ARTIFACT LAYER -->
+        <section class="canvas-panel">
+            <iframe 
+                class="canvas-iframe" 
+                src="https://chat.z.ai/space/t13ms5s9djm0-art" 
+                title="DTEP Architectural Blueprint Canvas"
+                sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+    </div>
+
+</body>
+</html>
